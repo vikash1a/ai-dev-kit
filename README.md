@@ -21,7 +21,8 @@ ai-dev-kit/
 │   ├── commit/SKILL.md         # /commit (reads staged diff & conventional commit)
 │   ├── review/SKILL.md         # /review (multi-dimension code review)
 │   ├── spec/SKILL.md           # /spec (feature spec & implementation plan)
-│   └── qa/SKILL.md             # /qa (QA checklist & edge cases)
+│   ├── qa/SKILL.md             # /qa (QA checklist & edge cases)
+│   └── issue-to-pr/SKILL.md    # /issue-to-pr (implement GitHub issue & open PR)
 └── README.md
 ```
 
@@ -34,6 +35,7 @@ ai-dev-kit/
 - **`/review`**: Analyzes code/diff across correctness, security, maintainability, and test coverage.
 - **`/spec <feature>`**: Generates structured feature implementation plans with tasks and risks.
 - **`/qa <target>`**: Generates exhaustive QA test matrices covering validation, permissions, and edge cases.
+- **`/issue-to-pr <issue>`**: Reads a GitHub issue, creates a branch, implements and verifies the change, commits, pushes, and opens a linked PR.
 
 ### 2. Specialized Subagents (`agents/`)
 - **`security-auditor`**: Dedicated AppSec subagent for vulnerability assessments, secret detection, injection checks, and dependency audits.
